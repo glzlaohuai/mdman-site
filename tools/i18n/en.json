@@ -1,0 +1,177 @@
+{
+ "meta": {
+  "lang": "en",
+  "locale": "en_US",
+  "label": "English"
+ },
+ "name": "MDMan",
+ "nav": [
+  "Features",
+  "Support",
+  "Privacy"
+ ],
+ "language_label": "Language",
+ "title": "MDMan: Markdown reader and editor for Mac",
+ "desc": "Read and write Markdown on your Mac. A clean reading view, side-by-side editing with live preview, math, Mermaid diagrams, folders and Quick Look. Your files stay where they are.",
+ "hero_kicker": "For Mac · macOS 14 or later",
+ "hero_title": "Markdown, beautifully readable.",
+ "hero_body": "MDMan opens your Markdown files in a calm reading view, and lets you write with a live preview beside you. No library to import into, no account: just your files, wherever they are.",
+ "cta_soon": "Coming soon on the Mac App Store",
+ "cta": "Download on the Mac App Store",
+ "cta_support": "Get support",
+ "screenshots_label": "Screenshots",
+ "shots": {
+  "read": "A document in the reading view, with an outline of its headings",
+  "split": "Writing in the editor with the live preview beside it",
+  "diagram": "LaTeX, Mermaid and syntax highlighting, rendered offline",
+  "source": "Edit and read side by side, in light or dark"
+ },
+ "features_title": "Everything you need to read and write Markdown",
+ "features": [
+  [
+   "A reading view made for reading",
+   "Comfortable typography, light and dark appearance, syntax-highlighted code, tables, task lists and GitHub-style callouts."
+  ],
+  [
+   "Write with a live preview",
+   "Edit the Markdown on the left and see the result on the right, scrolled in step. Or hide the preview and just write. Changes save automatically."
+  ],
+  [
+   "Math and diagrams",
+   "LaTeX math with KaTeX and Mermaid diagrams render right in the document, also offline."
+  ],
+  [
+   "Folders and outline",
+   "Open a folder to browse its documents in the sidebar, and jump to any heading from the outline."
+  ],
+  [
+   "Images, pasted or dropped",
+   "Paste a screenshot or drop an image into the editor. MDMan saves it next to the document and links it for you."
+  ],
+  [
+   "Quick Look in Finder",
+   "Select a Markdown file in Finder and press Space to see it rendered, without opening the app."
+  ]
+ ],
+ "pricing_title": "Free to read and write. One purchase to export.",
+ "free_title": "Free",
+ "free_items": [
+  "Reading view, editor and live preview",
+  "Math, Mermaid diagrams, tables and callouts",
+  "Folders, outline and Find",
+  "Image paste and drop",
+  "Quick Look previews in Finder"
+ ],
+ "pro_title": "MDMan Pro",
+ "pro_note": "One-time purchase · no subscription",
+ "pro_items": [
+  "Export as PDF, paginated and print-ready",
+  "Export as a self-contained HTML page",
+  "Print the rendered document"
+ ],
+ "pro_price": "Price is shown by the App Store in your region.",
+ "foot_rights": "© 2026 hiimobapps",
+ "foot_contact": "Contact",
+ "privacy_title": "Privacy Policy",
+ "privacy_desc": "MDMan works with your files on your Mac. No accounts, advertising, tracking or analytics.",
+ "updated_label": "Last updated:",
+ "support_title": "Support",
+ "support_desc": "Help with MDMan: opening files and folders, saving, images, math and diagrams, export, purchases and contact details.",
+ "privacy": [
+  [
+   "Summary",
+   [
+    "MDMan is published by hiimobapps. It has no accounts, advertising, tracking or third-party analytics, and there is no MDMan server. The app does not collect personal data."
+   ]
+  ],
+  [
+   "Your documents",
+   [
+    "MDMan opens, edits and saves the files and folders you choose, where they are on your Mac. Their contents never leave your Mac through MDMan. To reopen recent files and folders, the app keeps a list of them and the macOS permission to access them in its own container on your Mac.",
+    "Settings are stored locally. Deleting the app removes them."
+   ]
+  ],
+  [
+   "Images from the internet",
+   [
+    "When a document refers to an image on the web, MDMan downloads it from that address to show it, as a web browser would. That website may see your IP address. You can turn this off in Settings ▸ Preview ▸ Load images from the internet. Links you click open in your default browser."
+   ]
+  ],
+  [
+   "Quick Look",
+   [
+    "The Quick Look extension renders Markdown files you preview in Finder. It only reads the file being previewed and stores nothing."
+   ]
+  ],
+  [
+   "Purchases",
+   [
+    "Purchases and restores are handled by Apple through StoreKit under Apple’s terms. MDMan receives only the verified status of your purchase and never sees payment details."
+   ]
+  ],
+  [
+   "Children",
+   [
+    "MDMan does not knowingly collect information from anyone, including children."
+   ]
+  ],
+  [
+   "Contacting us",
+   [
+    "If you email us, we use your message only to reply, and you can ask us to delete it at any time: {email}."
+   ]
+  ],
+  [
+   "Changes",
+   [
+    "If this policy changes, the new version is published on this page with a new date."
+   ]
+  ]
+ ],
+ "support": {
+  "intro": "Questions, problems or ideas? Write to us and we’ll get back to you, usually within two working days.",
+  "email_label": "Email",
+  "faq_title": "Frequently asked questions",
+  "reqs_title": "Requirements",
+  "reqs": "A Mac with macOS 14 Sonoma or later, Apple silicon or Intel.",
+  "safety": "MDMan saves your documents as plain Markdown files. Keep backups of important documents, for example with Time Machine."
+ },
+ "faq": [
+  [
+   "How do I open a file or a folder?",
+   "Choose File ▸ Open… (⌘O) or File ▸ Open Folder… (⇧⌘O), drop it onto the MDMan window or the Dock icon, or double-click a Markdown file in Finder. The welcome window lists what you opened recently."
+  ],
+  [
+   "Do I need to save?",
+   "No. MDMan saves a moment after you stop typing, and again when you close the window or quit. If another app changes the file while you edit it, MDMan asks which version to keep."
+  ],
+  [
+   "How do I switch between reading and writing?",
+   "Use the switcher in the toolbar, or View ▸ Editor Only (⌘1), Editor and Preview (⌘2) and Reading View (⌘3)."
+  ],
+  [
+   "Where do pasted images go?",
+   "Into a folder named “assets” next to the document; you can change the name in Settings ▸ General. The image is linked with a relative path, so the document and its images can move together."
+  ],
+  [
+   "How do I write math and diagrams?",
+   "Put LaTeX between $ signs for inline math, or between $$ for a block. Write a Mermaid diagram in a code block marked mermaid."
+  ],
+  [
+   "How do I export a PDF or HTML?",
+   "Choose File ▸ Export, or the Export button in the toolbar. Exporting and printing are part of MDMan Pro, a one-time purchase."
+  ],
+  [
+   "I bought MDMan Pro but export is still locked.",
+   "Open MDMan ▸ MDMan Pro… and click Restore Purchase, signed in with the Apple Account you bought it with."
+  ],
+  [
+   "Quick Look doesn’t show the rendered file.",
+   "Open MDMan once after installing it, then check System Settings ▸ General ▸ Login Items & Extensions ▸ Quick Look and make sure MDMan is turned on."
+  ],
+  [
+   "How do I make MDMan open Markdown files by default?",
+   "In Finder, select a Markdown file, choose File ▸ Get Info, pick MDMan under “Open with” and click Change All. The welcome guide (Help ▸ Welcome Guide) can also do it for you."
+  ]
+ ]
+}

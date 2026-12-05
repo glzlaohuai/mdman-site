@@ -1,0 +1,177 @@
+{
+ "meta": {
+  "lang": "es",
+  "locale": "es_ES",
+  "label": "Español"
+ },
+ "name": "MDMan",
+ "nav": [
+  "Funciones",
+  "Soporte",
+  "Privacidad"
+ ],
+ "language_label": "Idioma",
+ "title": "MDMan: lector y editor de Markdown para Mac",
+ "desc": "Lee y escribe Markdown en tu Mac. Una vista de lectura limpia, edición en paralelo con vista previa en directo, fórmulas, diagramas Mermaid, carpetas y Vista rápida. Tus archivos se quedan donde están.",
+ "hero_kicker": "Para Mac · macOS 14 o posterior",
+ "hero_title": "Markdown, maravillosamente legible.",
+ "hero_body": "MDMan abre tus archivos Markdown en una vista de lectura serena y te deja escribir con una vista previa en directo a tu lado. Sin bibliotecas a las que importar, sin cuentas: solo tus archivos, estén donde estén.",
+ "cta_soon": "Muy pronto en el Mac App Store",
+ "cta": "Descárgalo en el Mac App Store",
+ "cta_support": "Obtener ayuda",
+ "screenshots_label": "Capturas de pantalla",
+ "shots": {
+  "read": "Un documento en la vista de lectura, con el esquema de sus encabezados",
+  "split": "Escribiendo en el editor con la vista previa en directo al lado",
+  "diagram": "LaTeX, Mermaid y resaltado de sintaxis, sin conexión",
+  "source": "Edita y lee en paralelo, en modo claro u oscuro"
+ },
+ "features_title": "Todo lo que necesitas para leer y escribir Markdown",
+ "features": [
+  [
+   "Una vista de lectura pensada para leer",
+   "Tipografía cómoda, aspecto claro y oscuro, código con resaltado de sintaxis, tablas, listas de tareas y avisos al estilo de GitHub."
+  ],
+  [
+   "Escribe con vista previa en directo",
+   "Edita el Markdown a la izquierda y ve el resultado a la derecha, con el desplazamiento sincronizado. O bien oculta la vista previa y, simplemente, escribe. Los cambios se guardan automáticamente."
+  ],
+  [
+   "Fórmulas y diagramas",
+   "Las fórmulas LaTeX con KaTeX y los diagramas Mermaid se muestran directamente en el documento, incluso sin conexión."
+  ],
+  [
+   "Carpetas y esquema",
+   "Abre una carpeta para explorar sus documentos en la barra lateral y salta a cualquier encabezado desde el esquema."
+  ],
+  [
+   "Imágenes pegadas o arrastradas",
+   "Pega una captura de pantalla o suelta una imagen en el editor. MDMan la guarda junto al documento y la enlaza por ti."
+  ],
+  [
+   "Vista rápida en el Finder",
+   "Selecciona un archivo Markdown en el Finder y pulsa la barra espaciadora para verlo renderizado, sin abrir la app."
+  ]
+ ],
+ "pricing_title": "Leer y escribir es gratis. Una sola compra para exportar.",
+ "free_title": "Gratis",
+ "free_items": [
+  "Vista de lectura, editor y vista previa en directo",
+  "Fórmulas, diagramas Mermaid, tablas y avisos",
+  "Carpetas, esquema y búsqueda",
+  "Pegar y soltar imágenes",
+  "Previsualizaciones con Vista rápida en el Finder"
+ ],
+ "pro_title": "MDMan Pro",
+ "pro_note": "Compra única · sin suscripción",
+ "pro_items": [
+  "Exportación a PDF, paginada y lista para imprimir",
+  "Exportación como página HTML independiente",
+  "Impresión del documento renderizado"
+ ],
+ "pro_price": "El App Store muestra el precio correspondiente a tu región.",
+ "foot_rights": "© 2026 hiimobapps",
+ "foot_contact": "Contacto",
+ "privacy_title": "Política de privacidad",
+ "privacy_desc": "MDMan trabaja con tus archivos en tu Mac. Sin cuentas, publicidad, seguimiento ni analíticas.",
+ "updated_label": "Última actualización:",
+ "support_title": "Soporte",
+ "support_desc": "Ayuda con MDMan: abrir archivos y carpetas, guardar, imágenes, fórmulas y diagramas, exportación, compras y datos de contacto.",
+ "privacy": [
+  [
+   "Resumen",
+   [
+    "MDMan está publicado por hiimobapps. No tiene cuentas, publicidad, seguimiento ni analíticas de terceros, y no existe ningún servidor de MDMan. La app no recopila datos personales."
+   ]
+  ],
+  [
+   "Tus documentos",
+   [
+    "MDMan abre, edita y guarda los archivos y carpetas que eliges, allí donde están en tu Mac. Su contenido nunca sale de tu Mac a través de MDMan. Para volver a abrir los archivos y carpetas recientes, la app guarda una lista de ellos y el permiso de macOS para acceder a ellos en su propio contenedor en tu Mac.",
+    "Los ajustes se guardan localmente. Al eliminar la app, se borran."
+   ]
+  ],
+  [
+   "Imágenes de internet",
+   [
+    "Cuando un documento hace referencia a una imagen de la web, MDMan la descarga de esa dirección para mostrarla, igual que haría un navegador. Ese sitio web puede ver tu dirección IP. Puedes desactivarlo en Ajustes ▸ Vista previa ▸ Cargar imágenes de internet. Los enlaces en los que haces clic se abren en tu navegador predeterminado."
+   ]
+  ],
+  [
+   "Vista rápida",
+   [
+    "La extensión de Vista rápida renderiza los archivos Markdown que previsualizas en el Finder. Solo lee el archivo que se está previsualizando y no guarda nada."
+   ]
+  ],
+  [
+   "Compras",
+   [
+    "Apple gestiona las compras y su restauración mediante StoreKit, según sus propias condiciones. MDMan solo recibe el estado verificado de tu compra y nunca ve tus datos de pago."
+   ]
+  ],
+  [
+   "Menores",
+   [
+    "MDMan no recopila a sabiendas información de nadie, incluidos los menores."
+   ]
+  ],
+  [
+   "Contacto",
+   [
+    "Si nos escribes un correo, solo usamos tu mensaje para responderte, y puedes pedirnos que lo eliminemos en cualquier momento: {email}."
+   ]
+  ],
+  [
+   "Cambios",
+   [
+    "Si esta política cambia, la nueva versión se publicará en esta página con una fecha nueva."
+   ]
+  ]
+ ],
+ "support": {
+  "intro": "¿Preguntas, problemas o ideas? Escríbenos y te responderemos, normalmente en un plazo de dos días laborables.",
+  "email_label": "Correo electrónico",
+  "faq_title": "Preguntas frecuentes",
+  "reqs_title": "Requisitos",
+  "reqs": "Un Mac con macOS 14 Sonoma o posterior, con chip de Apple o procesador Intel.",
+  "safety": "MDMan guarda tus documentos como archivos Markdown sin formato. Haz copias de seguridad de tus documentos importantes, por ejemplo con Time Machine."
+ },
+ "faq": [
+  [
+   "¿Cómo abro un archivo o una carpeta?",
+   "Elige Archivo ▸ Abrir… (⌘O) o Archivo ▸ Abrir carpeta… (⇧⌘O), arrástralo a la ventana de MDMan o a su icono del Dock, o haz doble clic en un archivo Markdown en el Finder. La ventana de bienvenida muestra lo que has abierto recientemente."
+  ],
+  [
+   "¿Tengo que guardar?",
+   "No. MDMan guarda un momento después de que dejes de escribir, y de nuevo cuando cierras la ventana o sales de la app. Si otra app cambia el archivo mientras lo editas, MDMan te pregunta qué versión quieres conservar."
+  ],
+  [
+   "¿Cómo cambio entre leer y escribir?",
+   "Usa el selector de la barra de herramientas, o Visualización ▸ Solo editor (⌘1), Editor y vista previa (⌘2) y Vista de lectura (⌘3)."
+  ],
+  [
+   "¿Dónde van las imágenes pegadas?",
+   "A una carpeta llamada “assets” junto al documento; puedes cambiar el nombre en Ajustes ▸ General. La imagen se enlaza con una ruta relativa, así que el documento y sus imágenes pueden moverse juntos."
+  ],
+  [
+   "¿Cómo escribo fórmulas y diagramas?",
+   "Pon el LaTeX entre signos $ para una fórmula en línea, o entre $$ para un bloque. Escribe un diagrama Mermaid en un bloque de código marcado como mermaid."
+  ],
+  [
+   "¿Cómo exporto a PDF o HTML?",
+   "Elige Archivo ▸ Exportar, o el botón Exportar de la barra de herramientas. La exportación y la impresión forman parte de MDMan Pro, una compra única."
+  ],
+  [
+   "Compré MDMan Pro, pero la exportación sigue bloqueada.",
+   "Abre MDMan ▸ MDMan Pro… y haz clic en Restaurar compra, con la sesión iniciada en la cuenta de Apple con la que lo compraste."
+  ],
+  [
+   "Vista rápida no muestra el archivo renderizado.",
+   "Abre MDMan una vez después de instalarlo y, luego, comprueba en Ajustes del Sistema ▸ General ▸ Ítems de inicio y extensiones ▸ Vista rápida que MDMan esté activado."
+  ],
+  [
+   "¿Cómo hago que MDMan abra los archivos Markdown por omisión?",
+   "En el Finder, selecciona un archivo Markdown, elige Archivo ▸ Obtener información, selecciona MDMan en “Abrir con” y haz clic en Cambiar todo. La guía de bienvenida (Ayuda ▸ Guía de bienvenida) también puede hacerlo por ti."
+  ]
+ ]
+}

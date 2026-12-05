@@ -1,0 +1,177 @@
+{
+ "meta": {
+  "lang": "fr",
+  "locale": "fr_FR",
+  "label": "Français"
+ },
+ "name": "MDMan",
+ "nav": [
+  "Fonctionnalités",
+  "Assistance",
+  "Confidentialité"
+ ],
+ "language_label": "Langue",
+ "title": "MDMan : lecteur et éditeur Markdown pour Mac",
+ "desc": "Lisez et écrivez en Markdown sur votre Mac. Un mode lecture épuré, l’éditeur et l’aperçu en direct côte à côte, les formules, les diagrammes Mermaid, les dossiers et Coup d’œil. Vos fichiers restent là où ils sont.",
+ "hero_kicker": "Pour Mac · macOS 14 ou version ultérieure",
+ "hero_title": "Le Markdown, agréable à lire.",
+ "hero_body": "MDMan ouvre vos fichiers Markdown dans un mode lecture apaisant et vous permet d’écrire avec un aperçu en direct juste à côté. Aucune bibliothèque dans laquelle importer, aucun compte : simplement vos fichiers, où qu’ils se trouvent.",
+ "cta_soon": "Bientôt sur le Mac App Store",
+ "cta": "Télécharger dans le Mac App Store",
+ "cta_support": "Obtenir de l’aide",
+ "screenshots_label": "Captures d’écran",
+ "shots": {
+  "read": "Un document en mode lecture, avec le plan de ses titres",
+  "split": "Rédaction dans l’éditeur, avec l’aperçu en direct à côté",
+  "diagram": "LaTeX, Mermaid et coloration syntaxique, rendus hors ligne",
+  "source": "Éditez et lisez côte à côte, en clair ou en sombre"
+ },
+ "features_title": "Tout ce qu’il faut pour lire et écrire en Markdown",
+ "features": [
+  [
+   "Un mode lecture pensé pour lire",
+   "Une typographie confortable, l’apparence claire ou sombre, du code avec coloration syntaxique, des tableaux, des listes de tâches et des encadrés de style GitHub."
+  ],
+  [
+   "Écrivez avec un aperçu en direct",
+   "Modifiez le Markdown à gauche et voyez le résultat à droite, avec un défilement synchronisé. Ou masquez l’aperçu et écrivez, tout simplement. Vos modifications sont enregistrées automatiquement."
+  ],
+  [
+   "Formules et diagrammes",
+   "Les formules LaTeX avec KaTeX et les diagrammes Mermaid s’affichent directement dans le document, même hors ligne."
+  ],
+  [
+   "Dossiers et plan",
+   "Ouvrez un dossier pour parcourir ses documents dans la barre latérale, et rejoignez n’importe quel titre depuis le plan."
+  ],
+  [
+   "Images collées ou déposées",
+   "Collez une capture d’écran ou déposez une image dans l’éditeur. MDMan l’enregistre à côté du document et insère le lien pour vous."
+  ],
+  [
+   "Coup d’œil dans le Finder",
+   "Sélectionnez un fichier Markdown dans le Finder et appuyez sur Espace pour le voir mis en forme, sans ouvrir l’app."
+  ]
+ ],
+ "pricing_title": "Lecture et écriture gratuites. Un seul achat pour exporter.",
+ "free_title": "Gratuit",
+ "free_items": [
+  "Mode lecture, éditeur et aperçu en direct",
+  "Formules, diagrammes Mermaid, tableaux et encadrés",
+  "Dossiers, plan et recherche",
+  "Images collées et déposées",
+  "Aperçus Coup d’œil dans le Finder"
+ ],
+ "pro_title": "MDMan Pro",
+ "pro_note": "Achat unique · sans abonnement",
+ "pro_items": [
+  "Export PDF, paginé et prêt à imprimer",
+  "Export en page HTML autonome",
+  "Impression du document mis en forme"
+ ],
+ "pro_price": "Le prix est indiqué par l’App Store de votre région.",
+ "foot_rights": "© 2026 hiimobapps",
+ "foot_contact": "Contact",
+ "privacy_title": "Politique de confidentialité",
+ "privacy_desc": "MDMan travaille avec vos fichiers, sur votre Mac. Ni compte, ni publicité, ni suivi, ni outil d’analyse.",
+ "updated_label": "Dernière mise à jour :",
+ "support_title": "Assistance",
+ "support_desc": "Aide pour MDMan : ouvrir des fichiers et des dossiers, enregistrer, images, formules et diagrammes, export, achats et coordonnées.",
+ "privacy": [
+  [
+   "En bref",
+   [
+    "MDMan est publié par hiimobapps. L’app ne comporte ni compte, ni publicité, ni suivi, ni outil d’analyse tiers, et il n’existe aucun serveur MDMan. L’app ne collecte aucune donnée personnelle."
+   ]
+  ],
+  [
+   "Vos documents",
+   [
+    "MDMan ouvre, modifie et enregistre les fichiers et dossiers que vous choisissez, là où ils se trouvent sur votre Mac. Leur contenu ne quitte jamais votre Mac par l’intermédiaire de MDMan. Pour rouvrir vos fichiers et dossiers récents, l’app conserve leur liste, ainsi que l’autorisation macOS d’y accéder, dans son propre conteneur sur votre Mac.",
+    "Les réglages sont stockés localement. Ils sont supprimés avec l’app."
+   ]
+  ],
+  [
+   "Images provenant d’Internet",
+   [
+    "Lorsqu’un document fait référence à une image sur le Web, MDMan la télécharge depuis cette adresse pour l’afficher, comme le ferait un navigateur. Le site concerné peut alors voir votre adresse IP. Vous pouvez désactiver ce comportement dans Réglages ▸ Aperçu ▸ Charger les images depuis Internet. Les liens sur lesquels vous cliquez s’ouvrent dans votre navigateur par défaut."
+   ]
+  ],
+  [
+   "Coup d’œil",
+   [
+    "L’extension Coup d’œil affiche les fichiers Markdown que vous prévisualisez dans le Finder. Elle lit uniquement le fichier prévisualisé et n’enregistre rien."
+   ]
+  ],
+  [
+   "Achats",
+   [
+    "Les achats et leur restauration sont gérés par Apple via StoreKit, selon les conditions d’Apple. MDMan reçoit uniquement le statut vérifié de votre achat et n’a jamais accès à vos informations de paiement."
+   ]
+  ],
+  [
+   "Enfants",
+   [
+    "MDMan ne collecte sciemment aucune information auprès de quiconque, y compris des enfants."
+   ]
+  ],
+  [
+   "Nous contacter",
+   [
+    "Si vous nous écrivez, nous utilisons votre message uniquement pour vous répondre, et vous pouvez nous demander de le supprimer à tout moment : {email}."
+   ]
+  ],
+  [
+   "Modifications",
+   [
+    "Si cette politique change, la nouvelle version est publiée sur cette page avec une nouvelle date."
+   ]
+  ]
+ ],
+ "support": {
+  "intro": "Une question, un problème ou une idée ? Écrivez-nous : nous vous répondons généralement sous deux jours ouvrés.",
+  "email_label": "E-mail",
+  "faq_title": "Questions fréquentes",
+  "reqs_title": "Configuration requise",
+  "reqs": "Un Mac équipé de macOS 14 Sonoma ou version ultérieure, avec puce Apple ou processeur Intel.",
+  "safety": "MDMan enregistre vos documents sous forme de fichiers Markdown standard. Conservez des sauvegardes de vos documents importants, par exemple avec Time Machine."
+ },
+ "faq": [
+  [
+   "Comment ouvrir un fichier ou un dossier ?",
+   "Choisissez Fichier ▸ Ouvrir… (⌘O) ou Fichier ▸ Ouvrir un dossier… (⇧⌘O), déposez-le sur la fenêtre de MDMan ou sur son icône dans le Dock, ou double-cliquez sur un fichier Markdown dans le Finder. La fenêtre de bienvenue répertorie ce que vous avez ouvert récemment."
+  ],
+  [
+   "Dois-je enregistrer ?",
+   "Non. MDMan enregistre quelques instants après que vous avez cessé de taper, puis à nouveau lorsque vous fermez la fenêtre ou quittez l’app. Si une autre app modifie le fichier pendant que vous l’éditez, MDMan vous demande quelle version conserver."
+  ],
+  [
+   "Comment passer de la lecture à l’écriture ?",
+   "Utilisez le sélecteur de la barre d’outils, ou Présentation ▸ Éditeur seul (⌘1), Éditeur et aperçu (⌘2) et Mode lecture (⌘3)."
+  ],
+  [
+   "Où vont les images collées ?",
+   "Dans un dossier nommé « assets » à côté du document ; vous pouvez changer ce nom dans Réglages ▸ Général. L’image est liée par un chemin relatif : le document et ses images peuvent donc être déplacés ensemble."
+  ],
+  [
+   "Comment écrire des formules et des diagrammes ?",
+   "Placez le LaTeX entre des signes $ pour une formule dans le texte, ou entre $$ pour un bloc. Écrivez un diagramme Mermaid dans un bloc de code marqué mermaid."
+  ],
+  [
+   "Comment exporter en PDF ou en HTML ?",
+   "Choisissez Fichier ▸ Exporter, ou le bouton Exporter de la barre d’outils. L’export et l’impression font partie de MDMan Pro, un achat unique."
+  ],
+  [
+   "J’ai acheté MDMan Pro, mais l’export est toujours verrouillé.",
+   "Ouvrez MDMan ▸ MDMan Pro… et cliquez sur Restaurer l’achat, en étant connecté avec le compte Apple utilisé lors de l’achat."
+  ],
+  [
+   "Coup d’œil n’affiche pas le fichier mis en forme.",
+   "Ouvrez MDMan une fois après l’avoir installé, puis vérifiez dans Réglages Système ▸ Général ▸ Ouverture et extensions ▸ Coup d’œil que MDMan est bien activé."
+  ],
+  [
+   "Comment faire de MDMan l’app par défaut pour les fichiers Markdown ?",
+   "Dans le Finder, sélectionnez un fichier Markdown, choisissez Fichier ▸ Lire les informations, sélectionnez MDMan sous « Ouvrir avec » et cliquez sur Tout modifier. Le guide de bienvenue (Aide ▸ Guide de bienvenue) peut aussi s’en charger pour vous."
+  ]
+ ]
+}
